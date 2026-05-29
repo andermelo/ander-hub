@@ -1,0 +1,8 @@
+{
+  "name": "create-infographic",
+  "version": "0.1.0",
+  "description": "Gera layouts estruturados de infográfico no estilo Excalidraw a partir de screenshots e referências de tela.",
+  "author": { "name": "Anderson Melo", "url": "https://ander.codes" },
+  "homepage": "https://ander.codes/hub/create-infographic",
+  "keywords": ["infographic", "screenshots", "excalidraw", "visual", "json-spec"]
+}

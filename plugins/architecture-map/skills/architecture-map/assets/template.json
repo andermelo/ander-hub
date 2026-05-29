@@ -1,0 +1,63 @@
+{
+  "$schema": "https://example.com/architecture-map.schema.json",
+  "metadata": {
+    "app_name": "REPLACE",
+    "version": "REPLACE",
+    "generated_at": "YYYY-MM-DD",
+    "architecture_pattern": "Clean Architecture | MVC | Modular Monolith | etc.",
+    "state_management": "Riverpod | Redux | Zustand | Context | none",
+    "routing": "GoRouter | Next.js App Router | Express | etc.",
+    "backend": "Supabase | Postgres | MySQL | etc.",
+    "platforms": ["iOS", "Android", "Web"]
+  },
+  "layers": [
+    { "name": "Presentation", "depends_on": ["Domain"], "elements": ["Pages", "Components", "Providers"] },
+    { "name": "Domain",       "depends_on": [],         "elements": ["Entities", "Use cases", "Repository interfaces"] },
+    { "name": "Data",         "depends_on": ["Domain"], "elements": ["Datasources", "Repository impl", "DTOs"] },
+    { "name": "Infrastructure","depends_on": [],        "elements": ["HTTP client", "Database client", "External SDKs"] }
+  ],
+  "routes": [
+    { "path": "/example", "name": "example", "handler": "ExampleHandler", "protection": "public|protected", "notes": "..." }
+  ],
+  "features": [
+    {
+      "name": "example_feature",
+      "description": "What this feature does in one line.",
+      "layers": ["domain", "data", "presentation"],
+      "entities": [],
+      "usecases": [],
+      "datasources": [],
+      "repositories": [],
+      "providers": [],
+      "pages": [],
+      "external_services": []
+    }
+  ],
+  "services": [
+    { "file": "example_service.ts", "purpose": "One-line description of what this service does" }
+  ],
+  "external_integrations": [
+    {
+      "id": "supabase",
+      "name": "Supabase",
+      "purpose": "Auth + database + storage",
+      "files_touched": 0,
+      "primary_files": [],
+      "apis": []
+    }
+  ],
+  "dependencies": {
+    "core": [],
+    "ui": [],
+    "state_routing": [],
+    "backend": [],
+    "monitoring": [],
+    "dev": []
+  },
+  "patterns": {
+    "error_handling": "Result<T> | try/catch | error boundaries",
+    "dependency_injection": "Manual | Riverpod | NestJS | Spring",
+    "caching": [],
+    "feature_flags": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "architecture-map",
+  "version": "0.1.0",
+  "description": "Gera um mapa de arquitetura interativo (HTML + JSON) de página única para qualquer codebase.",
+  "author": { "name": "Anderson Melo", "url": "https://ander.codes" },
+  "homepage": "https://ander.codes/hub/architecture-map",
+  "keywords": ["architecture", "diagram", "visualization", "codebase", "flow-diagram"]
+}

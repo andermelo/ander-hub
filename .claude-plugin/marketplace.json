@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "ander-hub",
+  "description": "Skills, plugins, subagents e pets do Anderson Melo — compartilhados pra Claude Code, Cowork, Codex e além.",
+  "owner": {
+    "name": "Anderson Melo",
+    "url": "https://ander.codes"
+  },
+  "plugins": [
+    {
+      "name": "architecture-map",
+      "description": "Gera um mapa de arquitetura interativo (HTML + JSON) de página única para qualquer codebase, com grafo de nós por categoria e fluxos selecionáveis passo a passo.",
+      "author": { "name": "Anderson Melo", "url": "https://ander.codes" },
+      "category": "development",
+      "source": "./plugins/architecture-map",
+      "homepage": "https://ander.codes/hub/architecture-map"
+    },
+    {
+      "name": "create-infographic",
+      "description": "Gera layouts estruturados de infográfico no estilo Excalidraw a partir de screenshots e referências de tela.",
+      "author": { "name": "Anderson Melo", "url": "https://ander.codes" },
+      "category": "design",
+      "source": "./plugins/create-infographic",
+      "homepage": "https://ander.codes/hub/create-infographic"
+    }
+  ]
+}
